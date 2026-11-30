@@ -1,21 +1,7 @@
 {
-  "generated": "2026-11-29T14:46:09.748549+00:00",
-  "total": 3,
+  "generated": "2026-11-30T17:49:10.926840+00:00",
+  "total": 2,
   "items": [
-    {
-      "id": "0bd05f1c0d02",
-      "title": "US Treasury Investigates Cyber Incident Amid Reported Federal Agency Breaches",
-      "url": "https://www.infosecurity-magazine.com/news/us-treasury-cyber-incident/",
-      "summary": "The Treasury’s Crimes Enforcement Network is investigating a cyber incident and took some services offline",
-      "source": "Infosecurity Magazine",
-      "category": "Security News",
-      "section": "news",
-      "tags": [
-        "IGA",
-        "Threat"
-      ],
-      "published": "2026-11-25T11:45:00+00:00"
-    },
     {
       "id": "0eeb2b3c5f90",
       "title": "New Inception Extortion Brand Tied to SSO Vishing Campaign",
@@ -46,15 +32,11 @@
     }
   ],
   "tag_index": {
-    "IGA": [
-      "0bd05f1c0d02"
-    ],
-    "Threat": [
-      "0bd05f1c0d02",
-      "8348ca5d56b5"
-    ],
     "Vendor News": [
       "0eeb2b3c5f90",
+      "8348ca5d56b5"
+    ],
+    "Threat": [
       "8348ca5d56b5"
     ],
     "Vulnerability": [
@@ -63,7 +45,6 @@
   },
   "category_index": {
     "Security News": [
-      "0bd05f1c0d02",
       "0eeb2b3c5f90",
       "8348ca5d56b5"
     ]
