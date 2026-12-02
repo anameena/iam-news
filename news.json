@@ -1,52 +1,33 @@
 {
-  "generated": "2026-11-30T17:49:10.926840+00:00",
-  "total": 2,
+  "generated": "2026-12-02T00:43:51.353666+00:00",
+  "total": 1,
   "items": [
     {
-      "id": "0eeb2b3c5f90",
-      "title": "New Inception Extortion Brand Tied to SSO Vishing Campaign",
-      "url": "https://www.infosecurity-magazine.com/news/inception-extortion-sso-vishing/",
-      "summary": "Okta and ReversingLabs linked Inception to an SSO vishing campaign targeting employee credentials",
-      "source": "Infosecurity Magazine",
-      "category": "Security News",
+      "id": "8b82a8c910e2",
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+      "source": "BleepingComputer",
+      "category": "Vendor",
       "section": "vendor",
       "tags": [
-        "Vendor News"
+        "IGA",
+        "Threat"
       ],
-      "published": "2026-11-24T16:30:00+00:00"
-    },
-    {
-      "id": "8348ca5d56b5",
-      "title": "Attackers exploited Microsoft Entra Connect Health flaw to access tenant data",
-      "url": "https://www.helpnetsecurity.com/2026/11/23/microsoft-entra-connect-health-vulnerability-tenant-data/",
-      "summary": "Attackers exploited a vulnerability in the Microsoft Entra Connect Health API to read the technical contact email addresses and configuration details of Entra tenants, the company warned affected organizations. Microsoft Entra Connect Health is a cloud-based …",
-      "source": "Help Net Security",
-      "category": "Security News",
-      "section": "vendor",
-      "tags": [
-        "Threat",
-        "Vendor News",
-        "Vulnerability"
-      ],
-      "published": "2026-11-23T10:34:01+00:00"
+      "published": "2026-11-30T13:08:08+00:00"
     }
   ],
   "tag_index": {
-    "Vendor News": [
-      "0eeb2b3c5f90",
-      "8348ca5d56b5"
+    "IGA": [
+      "8b82a8c910e2"
     ],
     "Threat": [
-      "8348ca5d56b5"
-    ],
-    "Vulnerability": [
-      "8348ca5d56b5"
+      "8b82a8c910e2"
     ]
   },
   "category_index": {
-    "Security News": [
-      "0eeb2b3c5f90",
-      "8348ca5d56b5"
+    "Vendor": [
+      "8b82a8c910e2"
     ]
   }
 }
