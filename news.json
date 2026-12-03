@@ -1,33 +1,7 @@
 {
-  "generated": "2026-12-02T00:43:51.353666+00:00",
-  "total": 1,
-  "items": [
-    {
-      "id": "8b82a8c910e2",
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-      "source": "BleepingComputer",
-      "category": "Vendor",
-      "section": "vendor",
-      "tags": [
-        "IGA",
-        "Threat"
-      ],
-      "published": "2026-11-30T13:08:08+00:00"
-    }
-  ],
-  "tag_index": {
-    "IGA": [
-      "8b82a8c910e2"
-    ],
-    "Threat": [
-      "8b82a8c910e2"
-    ]
-  },
-  "category_index": {
-    "Vendor": [
-      "8b82a8c910e2"
-    ]
-  }
+  "generated": "2026-12-03T05:55:04.356219+00:00",
+  "total": 0,
+  "items": [],
+  "tag_index": {},
+  "category_index": {}
 }
