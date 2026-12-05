@@ -1,7 +1,33 @@
 {
-  "generated": "2026-12-04T06:35:07.472132+00:00",
-  "total": 0,
-  "items": [],
-  "tag_index": {},
-  "category_index": {}
+  "generated": "2026-12-05T14:55:01.480678+00:00",
+  "total": 1,
+  "items": [
+    {
+      "id": "ef6606984a3c",
+      "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+      "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
+      "summary": "A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress. The devices, registered in November, were tied to 326 user identities, and each carried a name ma…",
+      "source": "Help Net Security",
+      "category": "Security News",
+      "section": "vendor",
+      "tags": [
+        "Threat",
+        "Vendor News"
+      ],
+      "published": "2026-12-04T12:41:06+00:00"
+    }
+  ],
+  "tag_index": {
+    "Threat": [
+      "ef6606984a3c"
+    ],
+    "Vendor News": [
+      "ef6606984a3c"
+    ]
+  },
+  "category_index": {
+    "Security News": [
+      "ef6606984a3c"
+    ]
+  }
 }
