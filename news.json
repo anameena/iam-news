@@ -1,7 +1,23 @@
 {
-  "generated": "2026-12-07T17:54:50.843989+00:00",
-  "total": 1,
+  "generated": "2026-12-08T17:27:35.776424+00:00",
+  "total": 2,
   "items": [
+    {
+      "id": "f594b9816d7b",
+      "title": "Saviynt brings AI agent authorization to existing enterprise gateways",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
+      "summary": "Saviynt has announced the general availability of Agent Identity Authority, an identity provider (IDP) purpose-built for AI agents and non-human identities, within Saviynt Zuma. Unlike traditional IDPs that are designed to authenticate human identities, Agent…",
+      "source": "Help Net Security",
+      "category": "Security News",
+      "section": "vendor",
+      "tags": [
+        "Authentication",
+        "IGA",
+        "AI Identity",
+        "Standards & Protocols"
+      ],
+      "published": "2026-12-07T14:27:32+00:00"
+    },
     {
       "id": "ef6606984a3c",
       "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
@@ -18,6 +34,18 @@
     }
   ],
   "tag_index": {
+    "Authentication": [
+      "f594b9816d7b"
+    ],
+    "IGA": [
+      "f594b9816d7b"
+    ],
+    "AI Identity": [
+      "f594b9816d7b"
+    ],
+    "Standards & Protocols": [
+      "f594b9816d7b"
+    ],
     "Threat": [
       "ef6606984a3c"
     ],
@@ -27,6 +55,7 @@
   },
   "category_index": {
     "Security News": [
+      "f594b9816d7b",
       "ef6606984a3c"
     ]
   }
