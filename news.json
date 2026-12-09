@@ -1,7 +1,64 @@
 {
-  "generated": "2026-12-08T17:27:35.776424+00:00",
-  "total": 2,
+  "generated": "2026-12-09T19:42:14.389078+00:00",
+  "total": 6,
   "items": [
+    {
+      "id": "8688276503a4",
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+      "source": "BleepingComputer",
+      "category": "Vendor",
+      "section": "vendor",
+      "tags": [
+        "IGA",
+        "Threat"
+      ],
+      "published": "2026-12-08T16:41:24+00:00"
+    },
+    {
+      "id": "e5077f6ba809",
+      "title": "Siemens Mendix OIDC Provider",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The followi…",
+      "source": "Cisa.gov",
+      "category": "Government",
+      "section": "news",
+      "tags": [
+        "Threat",
+        "Standards & Protocols",
+        "Vulnerability"
+      ],
+      "published": "2026-12-08T12:00:00+00:00"
+    },
+    {
+      "id": "cd66a637fc95",
+      "title": "P0 Security lets teams test AI agent access policies before enforcement",
+      "url": "https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/",
+      "summary": "P0 Security has added self-learning capabilities to its Runtime Access platform for AI agents. Available now, the capabilities help enterprises continuously refine access policies based on what agents do and the context in which they act. Recent AI agent fail…",
+      "source": "Help Net Security",
+      "category": "Security News",
+      "section": "vendor",
+      "tags": [
+        "Next-Gen IAM",
+        "AI Identity"
+      ],
+      "published": "2026-12-08T11:46:16+00:00"
+    },
+    {
+      "id": "1368359281ec",
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "source": "BleepingComputer",
+      "category": "Vendor",
+      "section": "vendor",
+      "tags": [
+        "IGA",
+        "Vulnerability"
+      ],
+      "published": "2026-12-08T11:35:20+00:00"
+    },
     {
       "id": "f594b9816d7b",
       "title": "Saviynt brings AI agent authorization to existing enterprise gateways",
@@ -34,27 +91,48 @@
     }
   ],
   "tag_index": {
-    "Authentication": [
-      "f594b9816d7b"
-    ],
     "IGA": [
-      "f594b9816d7b"
-    ],
-    "AI Identity": [
-      "f594b9816d7b"
-    ],
-    "Standards & Protocols": [
+      "8688276503a4",
+      "1368359281ec",
       "f594b9816d7b"
     ],
     "Threat": [
+      "8688276503a4",
+      "e5077f6ba809",
       "ef6606984a3c"
+    ],
+    "Standards & Protocols": [
+      "e5077f6ba809",
+      "f594b9816d7b"
+    ],
+    "Vulnerability": [
+      "e5077f6ba809",
+      "1368359281ec"
+    ],
+    "Next-Gen IAM": [
+      "cd66a637fc95"
+    ],
+    "AI Identity": [
+      "cd66a637fc95",
+      "f594b9816d7b"
+    ],
+    "Authentication": [
+      "f594b9816d7b"
     ],
     "Vendor News": [
       "ef6606984a3c"
     ]
   },
   "category_index": {
+    "Vendor": [
+      "8688276503a4",
+      "1368359281ec"
+    ],
+    "Government": [
+      "e5077f6ba809"
+    ],
     "Security News": [
+      "cd66a637fc95",
       "f594b9816d7b",
       "ef6606984a3c"
     ]
