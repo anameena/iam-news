@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-10T21:38:17.439382+00:00",
+  "generated": "2026-12-11T22:40:20.914667+00:00",
   "total": 4,
   "items": [
+    {
+      "id": "1281ed9cb0b0",
+      "title": "ITRS adds conversational incident investigation to Agentic SRE",
+      "url": "https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/",
+      "summary": "ITRS has expanded its Agentic SRE capabilities with Insights, a conversational investigation capability that lets teams question live telemetry in plain language, and a new MCP server that brings Agentic SRE into the AI tools they already use. Both are availa…",
+      "source": "Help Net Security",
+      "category": "Security News",
+      "section": "news",
+      "tags": [
+        "IGA"
+      ],
+      "published": "2026-12-10T13:39:08+00:00"
+    },
     {
       "id": "ea9cbfbc8e89",
       "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
@@ -14,20 +27,6 @@
         "Threat"
       ],
       "published": "2026-12-09T15:01:11+00:00"
-    },
-    {
-      "id": "8688276503a4",
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-      "source": "BleepingComputer",
-      "category": "Vendor",
-      "section": "vendor",
-      "tags": [
-        "IGA",
-        "Threat"
-      ],
-      "published": "2026-12-08T16:41:24+00:00"
     },
     {
       "id": "cd66a637fc95",
@@ -61,13 +60,12 @@
     }
   ],
   "tag_index": {
-    "Threat": [
-      "ea9cbfbc8e89",
-      "8688276503a4"
-    ],
     "IGA": [
-      "8688276503a4",
+      "1281ed9cb0b0",
       "f594b9816d7b"
+    ],
+    "Threat": [
+      "ea9cbfbc8e89"
     ],
     "Next-Gen IAM": [
       "cd66a637fc95"
@@ -84,13 +82,13 @@
     ]
   },
   "category_index": {
-    "Vendor": [
-      "ea9cbfbc8e89",
-      "8688276503a4"
-    ],
     "Security News": [
+      "1281ed9cb0b0",
       "cd66a637fc95",
       "f594b9816d7b"
+    ],
+    "Vendor": [
+      "ea9cbfbc8e89"
     ]
   }
 }
