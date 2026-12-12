@@ -1,19 +1,46 @@
 {
-  "generated": "2026-12-11T22:40:20.914667+00:00",
-  "total": 4,
+  "generated": "2026-12-12T21:17:16.381824+00:00",
+  "total": 6,
   "items": [
     {
-      "id": "1281ed9cb0b0",
-      "title": "ITRS adds conversational incident investigation to Agentic SRE",
-      "url": "https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/",
-      "summary": "ITRS has expanded its Agentic SRE capabilities with Insights, a conversational investigation capability that lets teams question live telemetry in plain language, and a new MCP server that brings Agentic SRE into the AI tools they already use. Both are availa…",
+      "id": "cd575a0c1288",
+      "title": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
+      "summary": "Grafana Labs has introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built observability model that builds dashboards, writes queries and investigates incidents on a team’s own infrastructure, and Grafana Gavel-1, a family of d…",
       "source": "Help Net Security",
       "category": "Security News",
       "section": "news",
       "tags": [
         "IGA"
       ],
-      "published": "2026-12-10T13:39:08+00:00"
+      "published": "2026-12-11T12:38:00+00:00"
+    },
+    {
+      "id": "a4799b50a62d",
+      "title": "Microsoft Entra gives admins a way to block unwanted identity changes",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
+      "summary": "Microsoft Entra resource policy lets organizations block certain identity configuration changes before they take effect, including the accidental deletion of an active Conditional Access policy. The feature is in preview. Source: Microsoft How Entra evaluates…",
+      "source": "Help Net Security",
+      "category": "Security News",
+      "section": "vendor",
+      "tags": [
+        "Vendor News"
+      ],
+      "published": "2026-12-11T09:32:40+00:00"
+    },
+    {
+      "id": "b7d91fd00540",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+      "source": "BleepingComputer",
+      "category": "Vendor",
+      "section": "vendor",
+      "tags": [
+        "IGA",
+        "Threat"
+      ],
+      "published": "2026-12-10T23:15:51+00:00"
     },
     {
       "id": "ea9cbfbc8e89",
@@ -61,10 +88,15 @@
   ],
   "tag_index": {
     "IGA": [
-      "1281ed9cb0b0",
+      "cd575a0c1288",
+      "b7d91fd00540",
       "f594b9816d7b"
     ],
+    "Vendor News": [
+      "a4799b50a62d"
+    ],
     "Threat": [
+      "b7d91fd00540",
       "ea9cbfbc8e89"
     ],
     "Next-Gen IAM": [
@@ -83,11 +115,13 @@
   },
   "category_index": {
     "Security News": [
-      "1281ed9cb0b0",
+      "cd575a0c1288",
+      "a4799b50a62d",
       "cd66a637fc95",
       "f594b9816d7b"
     ],
     "Vendor": [
+      "b7d91fd00540",
       "ea9cbfbc8e89"
     ]
   }
