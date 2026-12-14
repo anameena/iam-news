@@ -1,20 +1,7 @@
 {
-  "generated": "2026-12-13T20:37:54.508085+00:00",
-  "total": 6,
+  "generated": "2026-12-14T23:55:35.274790+00:00",
+  "total": 5,
   "items": [
-    {
-      "id": "cd575a0c1288",
-      "title": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
-      "summary": "Grafana Labs has introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built observability model that builds dashboards, writes queries and investigates incidents on a team’s own infrastructure, and Grafana Gavel-1, a family of d…",
-      "source": "Help Net Security",
-      "category": "Security News",
-      "section": "news",
-      "tags": [
-        "IGA"
-      ],
-      "published": "2026-12-11T12:38:00+00:00"
-    },
     {
       "id": "a4799b50a62d",
       "title": "Microsoft Entra gives admins a way to block unwanted identity changes",
@@ -87,13 +74,12 @@
     }
   ],
   "tag_index": {
-    "IGA": [
-      "cd575a0c1288",
-      "b7d91fd00540",
-      "f594b9816d7b"
-    ],
     "Vendor News": [
       "a4799b50a62d"
+    ],
+    "IGA": [
+      "b7d91fd00540",
+      "f594b9816d7b"
     ],
     "Threat": [
       "b7d91fd00540",
@@ -115,7 +101,6 @@
   },
   "category_index": {
     "Security News": [
-      "cd575a0c1288",
       "a4799b50a62d",
       "cd66a637fc95",
       "f594b9816d7b"
