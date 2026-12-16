@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T01:44:49.513190+00:00",
-  "total": 3,
+  "generated": "2026-12-16T16:29:35.478337+00:00",
+  "total": 2,
   "items": [
     {
       "id": "54cf58deb4a0",
@@ -14,19 +14,6 @@
         "Authentication"
       ],
       "published": "2026-12-14T14:32:29+00:00"
-    },
-    {
-      "id": "a4799b50a62d",
-      "title": "Microsoft Entra gives admins a way to block unwanted identity changes",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
-      "summary": "Microsoft Entra resource policy lets organizations block certain identity configuration changes before they take effect, including the accidental deletion of an active Conditional Access policy. The feature is in preview. Source: Microsoft How Entra evaluates…",
-      "source": "Help Net Security",
-      "category": "Security News",
-      "section": "vendor",
-      "tags": [
-        "Vendor News"
-      ],
-      "published": "2026-12-11T09:32:40+00:00"
     },
     {
       "id": "ea9cbfbc8e89",
@@ -46,17 +33,13 @@
     "Authentication": [
       "54cf58deb4a0"
     ],
-    "Vendor News": [
-      "a4799b50a62d"
-    ],
     "Threat": [
       "ea9cbfbc8e89"
     ]
   },
   "category_index": {
     "Security News": [
-      "54cf58deb4a0",
-      "a4799b50a62d"
+      "54cf58deb4a0"
     ],
     "Vendor": [
       "ea9cbfbc8e89"
