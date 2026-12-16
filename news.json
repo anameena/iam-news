@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-14T23:55:35.274790+00:00",
-  "total": 5,
+  "generated": "2026-12-16T01:44:49.513190+00:00",
+  "total": 3,
   "items": [
+    {
+      "id": "54cf58deb4a0",
+      "title": "RSA ID Plus Sovereign brings passwordless authentication to air-gapped networks",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/rsa-id-plus-sovereign/",
+      "summary": "RSA has announced that RSA ID Plus Sovereign will be generally available in January 2027. The new deployment option will enable organizations to run the complete RSA ID Plus identity and access management platform in their own private cloud, data center or ai…",
+      "source": "Help Net Security",
+      "category": "Security News",
+      "section": "news",
+      "tags": [
+        "Authentication"
+      ],
+      "published": "2026-12-14T14:32:29+00:00"
+    },
     {
       "id": "a4799b50a62d",
       "title": "Microsoft Entra gives admins a way to block unwanted identity changes",
@@ -16,20 +29,6 @@
       "published": "2026-12-11T09:32:40+00:00"
     },
     {
-      "id": "b7d91fd00540",
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-      "source": "BleepingComputer",
-      "category": "Vendor",
-      "section": "vendor",
-      "tags": [
-        "IGA",
-        "Threat"
-      ],
-      "published": "2026-12-10T23:15:51+00:00"
-    },
-    {
       "id": "ea9cbfbc8e89",
       "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
       "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
@@ -41,72 +40,25 @@
         "Threat"
       ],
       "published": "2026-12-09T15:01:11+00:00"
-    },
-    {
-      "id": "cd66a637fc95",
-      "title": "P0 Security lets teams test AI agent access policies before enforcement",
-      "url": "https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/",
-      "summary": "P0 Security has added self-learning capabilities to its Runtime Access platform for AI agents. Available now, the capabilities help enterprises continuously refine access policies based on what agents do and the context in which they act. Recent AI agent fail…",
-      "source": "Help Net Security",
-      "category": "Security News",
-      "section": "vendor",
-      "tags": [
-        "Next-Gen IAM",
-        "AI Identity"
-      ],
-      "published": "2026-12-08T11:46:16+00:00"
-    },
-    {
-      "id": "f594b9816d7b",
-      "title": "Saviynt brings AI agent authorization to existing enterprise gateways",
-      "url": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
-      "summary": "Saviynt has announced the general availability of Agent Identity Authority, an identity provider (IDP) purpose-built for AI agents and non-human identities, within Saviynt Zuma. Unlike traditional IDPs that are designed to authenticate human identities, Agent…",
-      "source": "Help Net Security",
-      "category": "Security News",
-      "section": "vendor",
-      "tags": [
-        "Authentication",
-        "IGA",
-        "AI Identity",
-        "Standards & Protocols"
-      ],
-      "published": "2026-12-07T14:27:32+00:00"
     }
   ],
   "tag_index": {
+    "Authentication": [
+      "54cf58deb4a0"
+    ],
     "Vendor News": [
       "a4799b50a62d"
     ],
-    "IGA": [
-      "b7d91fd00540",
-      "f594b9816d7b"
-    ],
     "Threat": [
-      "b7d91fd00540",
       "ea9cbfbc8e89"
-    ],
-    "Next-Gen IAM": [
-      "cd66a637fc95"
-    ],
-    "AI Identity": [
-      "cd66a637fc95",
-      "f594b9816d7b"
-    ],
-    "Authentication": [
-      "f594b9816d7b"
-    ],
-    "Standards & Protocols": [
-      "f594b9816d7b"
     ]
   },
   "category_index": {
     "Security News": [
-      "a4799b50a62d",
-      "cd66a637fc95",
-      "f594b9816d7b"
+      "54cf58deb4a0",
+      "a4799b50a62d"
     ],
     "Vendor": [
-      "b7d91fd00540",
       "ea9cbfbc8e89"
     ]
   }
