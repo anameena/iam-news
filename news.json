@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T16:29:35.478337+00:00",
-  "total": 2,
+  "generated": "2026-12-17T12:05:48.572659+00:00",
+  "total": 1,
   "items": [
     {
       "id": "54cf58deb4a0",
@@ -14,35 +14,16 @@
         "Authentication"
       ],
       "published": "2026-12-14T14:32:29+00:00"
-    },
-    {
-      "id": "ea9cbfbc8e89",
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security acros…",
-      "source": "BleepingComputer",
-      "category": "Vendor",
-      "section": "vendor",
-      "tags": [
-        "Threat"
-      ],
-      "published": "2026-12-09T15:01:11+00:00"
     }
   ],
   "tag_index": {
     "Authentication": [
       "54cf58deb4a0"
-    ],
-    "Threat": [
-      "ea9cbfbc8e89"
     ]
   },
   "category_index": {
     "Security News": [
       "54cf58deb4a0"
-    ],
-    "Vendor": [
-      "ea9cbfbc8e89"
     ]
   }
 }
