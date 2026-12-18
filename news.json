@@ -1,7 +1,23 @@
 {
-  "generated": "2026-12-17T12:05:48.572659+00:00",
-  "total": 1,
+  "generated": "2026-12-18T11:46:46.095441+00:00",
+  "total": 2,
   "items": [
+    {
+      "id": "d0a9d44f8d6e",
+      "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+      "summary": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response a…",
+      "source": "Help Net Security",
+      "category": "Security News",
+      "section": "news",
+      "tags": [
+        "Authentication",
+        "Threat",
+        "Standards & Protocols",
+        "Vulnerability"
+      ],
+      "published": "2026-12-16T15:05:35+00:00"
+    },
     {
       "id": "54cf58deb4a0",
       "title": "RSA ID Plus Sovereign brings passwordless authentication to air-gapped networks",
@@ -18,11 +34,22 @@
   ],
   "tag_index": {
     "Authentication": [
+      "d0a9d44f8d6e",
       "54cf58deb4a0"
+    ],
+    "Threat": [
+      "d0a9d44f8d6e"
+    ],
+    "Standards & Protocols": [
+      "d0a9d44f8d6e"
+    ],
+    "Vulnerability": [
+      "d0a9d44f8d6e"
     ]
   },
   "category_index": {
     "Security News": [
+      "d0a9d44f8d6e",
       "54cf58deb4a0"
     ]
   }
