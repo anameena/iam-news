@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-18T11:46:46.095441+00:00",
-  "total": 2,
+  "generated": "2026-12-19T11:14:27.235857+00:00",
+  "total": 3,
   "items": [
+    {
+      "id": "f65f75c7acdf",
+      "title": "Privileged Access Has Outgrown the Admin: See Findings in the 2026 Gartner® Magic Quadrant™ for PAM",
+      "url": "https://www.infosecurity-magazine.com/blogs/privileged-access-has-outgrown-the/",
+      "summary": "As privileged identities expand across cloud, automation and AI, discover what security leaders should consider when evaluating PAM platforms",
+      "source": "Infosecurity Magazine",
+      "category": "Security News",
+      "section": "whitepaper",
+      "tags": [
+        "PAM"
+      ],
+      "published": "2026-12-18T10:30:00+00:00"
+    },
     {
       "id": "d0a9d44f8d6e",
       "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
@@ -33,6 +46,9 @@
     }
   ],
   "tag_index": {
+    "PAM": [
+      "f65f75c7acdf"
+    ],
     "Authentication": [
       "d0a9d44f8d6e",
       "54cf58deb4a0"
@@ -49,6 +65,7 @@
   },
   "category_index": {
     "Security News": [
+      "f65f75c7acdf",
       "d0a9d44f8d6e",
       "54cf58deb4a0"
     ]
