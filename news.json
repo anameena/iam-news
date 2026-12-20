@@ -1,7 +1,21 @@
 {
-  "generated": "2026-12-19T11:14:27.235857+00:00",
-  "total": 3,
+  "generated": "2026-12-20T11:24:08.526116+00:00",
+  "total": 4,
   "items": [
+    {
+      "id": "65653c0ee4d2",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "source": "BleepingComputer",
+      "category": "Vendor",
+      "section": "vendor",
+      "tags": [
+        "Threat",
+        "Vulnerability"
+      ],
+      "published": "2026-12-18T19:54:51+00:00"
+    },
     {
       "id": "f65f75c7acdf",
       "title": "Privileged Access Has Outgrown the Admin: See Findings in the 2026 Gartner® Magic Quadrant™ for PAM",
@@ -46,6 +60,14 @@
     }
   ],
   "tag_index": {
+    "Threat": [
+      "65653c0ee4d2",
+      "d0a9d44f8d6e"
+    ],
+    "Vulnerability": [
+      "65653c0ee4d2",
+      "d0a9d44f8d6e"
+    ],
     "PAM": [
       "f65f75c7acdf"
     ],
@@ -53,17 +75,14 @@
       "d0a9d44f8d6e",
       "54cf58deb4a0"
     ],
-    "Threat": [
-      "d0a9d44f8d6e"
-    ],
     "Standards & Protocols": [
-      "d0a9d44f8d6e"
-    ],
-    "Vulnerability": [
       "d0a9d44f8d6e"
     ]
   },
   "category_index": {
+    "Vendor": [
+      "65653c0ee4d2"
+    ],
     "Security News": [
       "f65f75c7acdf",
       "d0a9d44f8d6e",
