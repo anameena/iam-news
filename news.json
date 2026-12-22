@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T13:50:35.533767+00:00",
-  "total": 4,
+  "generated": "2026-12-22T13:12:23.014712+00:00",
+  "total": 3,
   "items": [
     {
       "id": "65653c0ee4d2",
@@ -44,19 +44,6 @@
         "Vulnerability"
       ],
       "published": "2026-12-16T15:05:35+00:00"
-    },
-    {
-      "id": "54cf58deb4a0",
-      "title": "RSA ID Plus Sovereign brings passwordless authentication to air-gapped networks",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/rsa-id-plus-sovereign/",
-      "summary": "RSA has announced that RSA ID Plus Sovereign will be generally available in January 2027. The new deployment option will enable organizations to run the complete RSA ID Plus identity and access management platform in their own private cloud, data center or ai…",
-      "source": "Help Net Security",
-      "category": "Security News",
-      "section": "news",
-      "tags": [
-        "Authentication"
-      ],
-      "published": "2026-12-14T14:32:29+00:00"
     }
   ],
   "tag_index": {
@@ -72,8 +59,7 @@
       "f65f75c7acdf"
     ],
     "Authentication": [
-      "d0a9d44f8d6e",
-      "54cf58deb4a0"
+      "d0a9d44f8d6e"
     ],
     "Standards & Protocols": [
       "d0a9d44f8d6e"
@@ -85,8 +71,7 @@
     ],
     "Security News": [
       "f65f75c7acdf",
-      "d0a9d44f8d6e",
-      "54cf58deb4a0"
+      "d0a9d44f8d6e"
     ]
   }
 }
