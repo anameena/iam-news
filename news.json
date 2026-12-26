@@ -1,29 +1,7 @@
 {
-  "generated": "2026-12-25T12:50:48.404636+00:00",
-  "total": 1,
-  "items": [
-    {
-      "id": "f65f75c7acdf",
-      "title": "Privileged Access Has Outgrown the Admin: See Findings in the 2026 Gartner® Magic Quadrant™ for PAM",
-      "url": "https://www.infosecurity-magazine.com/blogs/privileged-access-has-outgrown-the/",
-      "summary": "As privileged identities expand across cloud, automation and AI, discover what security leaders should consider when evaluating PAM platforms",
-      "source": "Infosecurity Magazine",
-      "category": "Security News",
-      "section": "whitepaper",
-      "tags": [
-        "PAM"
-      ],
-      "published": "2026-12-18T10:30:00+00:00"
-    }
-  ],
-  "tag_index": {
-    "PAM": [
-      "f65f75c7acdf"
-    ]
-  },
-  "category_index": {
-    "Security News": [
-      "f65f75c7acdf"
-    ]
-  }
+  "generated": "2026-12-26T12:07:54.261382+00:00",
+  "total": 0,
+  "items": [],
+  "tag_index": {},
+  "category_index": {}
 }
