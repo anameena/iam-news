@@ -1,7 +1,39 @@
 {
-  "generated": "2026-12-31T13:40:43.027511+00:00",
-  "total": 0,
-  "items": [],
-  "tag_index": {},
-  "category_index": {}
+  "generated": "2027-01-01T14:11:41.898748+00:00",
+  "total": 1,
+  "items": [
+    {
+      "id": "75e49c58a12b",
+      "title": "The identity security blind spots attackers are counting on",
+      "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+      "summary": "What happens when a fraudulent job candidate gets access to company systems, an AI agent has more permissions than it needs, or stolen credentials go unnoticed for months? Over the past year, we’ve covered numerous reports looking at how identity-related thre…",
+      "source": "Help Net Security",
+      "category": "Security News",
+      "section": "breach",
+      "tags": [
+        "Breach",
+        "AI Identity",
+        "Threat"
+      ],
+      "published": "2026-12-31T05:30:46+00:00",
+      "vector": "Stolen Credentials",
+      "severity": "medium"
+    }
+  ],
+  "tag_index": {
+    "Breach": [
+      "75e49c58a12b"
+    ],
+    "AI Identity": [
+      "75e49c58a12b"
+    ],
+    "Threat": [
+      "75e49c58a12b"
+    ]
+  },
+  "category_index": {
+    "Security News": [
+      "75e49c58a12b"
+    ]
+  }
 }
